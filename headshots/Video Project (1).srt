@@ -1,0 +1,316 @@
+1
+00:00:01,310 --> 00:00:02,590
+Hello, welcome back.
+
+2
+00:00:02,990 --> 00:00:07,310
+This is video 2 of session 1 in the applied epidemiology module.
+
+3
+00:00:08,189 --> 00:00:25,550
+In the next few slides, I would like to show you a few examples from the history of epidemiology and I would like to use these examples to illustrate the previously described conceptual framework of epidemiology and show how that can be applied in practice.
+
+4
+00:00:28,740 --> 00:00:35,940
+In this slide or in this table you can see some selected milestones from the history of epidemiology.
+
+5
+00:00:37,500 --> 00:00:49,940
+While there are very important achievements and discoveries in the 1700s, 1800s or the early 1900s or even before,
+
+6
+00:00:50,550 --> 00:01:13,590
+the birth of modern epidemiology is usually put in the 1950s because in the 1950s large very influential studies were conducted and published such as the Framingham Heart Study or the case-control studies to show the association between smoking and lung cancer or for example the seven countries study.
+
+7
+00:01:14,960 --> 00:01:28,680
+This is far from being a comprehensive list of historical achievements in epidemiology and obviously the discoveries or key milestones did not stop in the 1980s.
+
+8
+00:01:30,960 --> 00:01:40,560
+In fact, the problem is more that after the 1980s there were so many important findings and achievements that it would be very hard to pick just a few.
+
+9
+00:01:41,200 --> 00:01:43,440
+and then present it in a table like this.
+
+10
+00:01:45,200 --> 00:01:52,160
+Anyway, in the next few slides I will go into the details of three specific examples.
+
+11
+00:01:53,440 --> 00:01:56,800
+I pick three from this table that you see here.
+
+12
+00:01:57,120 --> 00:02:05,880
+One will be from the 1800s, one from the mid 1900s and one from the late 1900s.
+
+13
+00:02:09,240 --> 00:02:14,800
+So my first example is John Snow and the cholera outbreak in London.
+
+14
+00:02:15,880 --> 00:02:32,040
+So in the 1840s devastating cholera epidemic was raging in London and at that time the scientific theory was that the reason for diseases such as cholera is the bad air.
+
+15
+00:02:32,320 --> 00:02:34,200
+It's also called the miasma theory.
+
+16
+00:02:34,820 --> 00:02:45,420
+and the doctors recommended people to open the windows and they were investigating, looking for sources of bad smell in order to prevent diseases.
+
+17
+00:02:46,780 --> 00:02:57,740
+However, John Snow, who was an anesthesiologist, he was quite skeptical about this myosma theory and he started to investigate this cholera outbreak.
+
+18
+00:02:58,540 --> 00:03:08,820
+He took a map and walked around in the part of London where most cases occurred and this part was the Soho district which is actually not far from UCL.
+
+19
+00:03:10,620 --> 00:03:22,050
+He knocked on every door and made notes of every individual who suffered from cholera and what he found was that there was a
+
+20
+00:03:23,360 --> 00:03:27,840
+severe cluster, a huge cluster of cases around Broad Street.
+
+21
+00:03:29,120 --> 00:03:33,040
+And what he did basically with this map, he made a comparison.
+
+22
+00:03:33,040 --> 00:03:40,240
+He actually described disease occurrence in a population, population of Soho, and he made a comparison between places.
+
+23
+00:03:40,480 --> 00:03:47,760
+He compared the disease frequency around the Broad Street and other parts of Soho.
+
+24
+00:03:48,390 --> 00:03:54,150
+And he found clear variation, clear difference in disease occurrence.
+
+25
+00:03:55,270 --> 00:03:56,630
+He asked the question why?
+
+26
+00:03:56,710 --> 00:04:03,350
+Why is it that people around Broad Street are far more likely to suffer from cholera?
+
+27
+00:04:04,630 --> 00:04:05,670
+And he had a theory.
+
+28
+00:04:06,630 --> 00:04:11,590
+He thought the reason is the pump that is located
+
+29
+00:04:11,860 --> 00:04:12,700
+on Broad Street.
+
+30
+00:04:13,100 --> 00:04:16,220
+Lots of people collected their drinking water from this pump.
+
+31
+00:04:17,820 --> 00:04:24,060
+And his theory was that the cholera somehow comes from this drinking water.
+
+32
+00:04:25,220 --> 00:04:37,659
+After he collected this data, he did some statistical analysis and actually proved that people who live far from Broad Street but still bring their water from this pump
+
+33
+00:04:38,020 --> 00:04:41,100
+more likely to develop cholera or suffer from cholera.
+
+34
+00:04:41,380 --> 00:04:50,020
+However, people who live maybe on Broad Street but bring their water from somewhere else, they had no disease in that household.
+
+35
+00:04:50,900 --> 00:04:59,780
+So basically he proved that the water and this source of drinking water was related to the disease.
+
+36
+00:05:01,550 --> 00:05:07,070
+And with this observation, he learned something about the cholera itself.
+
+37
+00:05:07,630 --> 00:05:10,430
+He learned that cholera spreads by water.
+
+38
+00:05:10,750 --> 00:05:16,550
+So his discovery was much more broader than what we can apply only in Soho.
+
+39
+00:05:16,990 --> 00:05:25,230
+We learned a new way how cholera spreads and what can be done to prevent this disease in the future.
+
+40
+00:05:25,880 --> 00:05:34,920
+So what he did, he went to the Broad Street, he took off the handle of the pump and after that the epidemic gradually decreased.
+
+41
+00:05:35,640 --> 00:05:52,280
+Unfortunately, he never had time to enjoy his success because his views and his achievement was not accepted by the scientific community at the time and he died before his
+
+42
+00:05:53,650 --> 00:05:55,090
+discovery was recognized.
+
+43
+00:05:56,010 --> 00:06:00,810
+Nonetheless, today we consider John Snow as one of the founders of epidemiology.
+
+44
+00:06:03,930 --> 00:06:12,090
+The other example comes from the mid-1900s and it's related to the relationship between lung cancer and smoking.
+
+45
+00:06:12,810 --> 00:06:21,970
+So in this graph you can see the lung cancer rates in various countries between 1950s and 2000s.
+
+46
+00:06:23,190 --> 00:06:35,270
+In fact, even earlier in the 1920s and 30s, doctors or scientists noticed there is a big increase in lung cancer rates in the UK, in the US and in many other countries.
+
+47
+00:06:36,390 --> 00:06:37,430
+Today it's obvious.
+
+48
+00:06:37,990 --> 00:06:45,510
+It's obvious that the reason for this big spike or the big increase in lung cancer rates is smoking.
+
+49
+00:06:46,090 --> 00:06:48,490
+But at that time it was far from being obvious.
+
+50
+00:06:48,850 --> 00:06:53,770
+It was just one of the theories, one of the hypotheses which needed to be tested.
+
+51
+00:06:54,890 --> 00:07:09,530
+And what scientists in the 1950s did, including Richard Dole and Bradford Hill in the UK and other scientists in the US, they conducted epidemiological studies
+
+52
+00:07:10,090 --> 00:07:19,210
+so-called case control studies, which we will discuss in later sessions, to prove that there is a connection between smoking and lung cancer.
+
+53
+00:07:20,570 --> 00:07:32,170
+It took a long time to make this knowledge an evidence and then make it obvious for everyone, but this was the start and this gave us
+
+54
+00:07:32,770 --> 00:07:35,130
+weapon to fight against lung cancer.
+
+55
+00:07:36,010 --> 00:07:49,210
+So today obviously there are lots of policies and interventions to reduce smoking in the population and they have an effect because today in many countries lung cancer rates are going down.
+
+56
+00:07:50,170 --> 00:07:56,970
+So once again there is a comparison over time because this is an example for comparison over time in lung cancer rates.
+
+57
+00:07:58,090 --> 00:08:16,210
+We investigate the causes, there is a proof or there is evidence of a certain factor, in this case the smoking to contribute lung cancer and then we reach some kind of causal understanding and then there is possibility for effective prevention.
+
+58
+00:08:20,970 --> 00:08:22,730
+This last example
+
+59
+00:08:24,220 --> 00:08:26,460
+relates to social inequalities in health.
+
+60
+00:08:27,900 --> 00:08:35,900
+Here in this chart you can see the ischemic heart disease mortality rate in China by education groups.
+
+61
+00:08:36,940 --> 00:08:50,860
+You can see that people with primary or no formal education have nearly three times higher risk of dying from heart disease compared to those with college or higher education.
+
+62
+00:08:51,550 --> 00:08:57,070
+So this graph or this chart comes from China but it could come from any country in the world.
+
+63
+00:08:58,750 --> 00:09:09,470
+And this is an example for comparison between different types of people because we compare disease rates between low and high educated people and we ask the question why.
+
+64
+00:09:10,830 --> 00:09:11,630
+The first
+
+65
+00:09:14,300 --> 00:09:31,260
+report that described this social inequality in mortality and various chronic disease outcomes was the Black Report published in 1980 in the UK.
+
+66
+00:09:32,220 --> 00:09:39,260
+So this was the first document that explored or introduced this idea of social inequality.
+
+67
+00:09:40,790 --> 00:09:54,470
+But it very quickly became tested and proved in many other contexts, not just in the UK, and became part of the research agenda around the world.
+
+68
+00:09:55,750 --> 00:10:03,110
+And if you're going back to the question why, why there is this social inequalities in health,
+
+69
+00:10:03,740 --> 00:10:11,980
+There have been lots of knowledge generated since the 1980s and we know a lot, although our knowledge is still not complete.
+
+70
+00:10:12,540 --> 00:10:32,740
+But for example, we identified or researchers identified a number of pathways that lead from poor socioeconomic background to poor health, such as the psychosocial pathway, the material pathway, behavioral cultural pathway or the
+
+71
+00:10:33,040 --> 00:10:33,840
+life course pathway.
+
+72
+00:10:34,800 --> 00:10:48,040
+Using this knowledge, lots of policies are introduced in order to reduce social inequalities and reduce ischemic heart disease rates in the population.
+
+73
+00:10:48,080 --> 00:10:55,760
+For example, reducing stress in the workplaces, improving material circumstances in individuals,
+
+74
+00:10:56,260 --> 00:10:58,340
+or focusing on early life.
+
+75
+00:11:00,510 --> 00:11:02,510
+to target the life course pathway.
+
+76
+00:11:02,830 --> 00:11:14,030
+Those are all interventions that are designed based on this observation and the research in finding the reasons for this difference.
+
+77
+00:11:15,470 --> 00:11:25,030
+So I hope that through these examples of John Snow and cholera, smoking and lung cancer and social inequalities in health,
+
+78
+00:11:25,630 --> 00:11:35,070
+I managed to illustrate how the conceptual or theoretical framework of epidemiology can be applied in practice.
+
+79
+00:11:36,110 --> 00:11:37,190
+Thank you for your attention
+
