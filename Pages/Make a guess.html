@@ -3,23 +3,26 @@
 <title>Make a quick guess</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap">
 <style>
-  body {  font-family: "DM Sans", Arial, Helvetica, sans-serif; font-size: 17px; line-height: 1.5; color: #000000; background: #ffffff; margin: 0; padding: 10px 70px 2px 70px; margin: 10px 70px 2px 70px;}
+  /* left and right space kept; no top or bottom space */
+  html, body { margin: 0; padding: 0; }
+  body { font-family: "DM Sans", Arial, Helvetica, sans-serif; font-size: 17px; line-height: 1.5; color: #000000; background: #ffffff; padding: 0 70px 8px 70px; }
   h2 { font-size: 20px; margin: 0 0 6px; }
-  p { margin: 0 0 12px; }
-  .choices { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0; }
+  p { margin: 0 0 8px; }
+  .choices { display: flex; flex-wrap: wrap; gap: 10px; margin: 8px 0 0; }
   button { font-family: inherit; min-height: 44px; padding: 10px 22px; font-size: 17px; font-weight: 600; border-radius: 10px; border: 2px solid #5f6720; background: #ffffff; color: #3f4514; cursor: pointer; }
   button:hover { background: #e8e9ab; }
   button:focus-visible { outline: 3px solid #000000; outline-offset: 2px; }
   button[aria-pressed="true"] { background: #8f993e; border-color: #8f993e; color: #000000; }
-  #feedback { margin-top: 12px; padding: 12px 14px; border-radius: 10px; border-left: 6px solid; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+  #feedback { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; border-left: 6px solid; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
   #feedback:empty { display: none; }
   #feedback.ok { border-color: #8f993e; }
   #feedback.no { border-color: #666666; }
+  @media (max-width: 600px) { body { padding: 0 20px 8px 20px; } }
 </style>
 </head>
 <body>
   <h2 id="q">When did lung cancer deaths among UK men peak?</h2>
-  <p>Make a quick guess. The lecturer covers this later in the video, so you can check your answer there.<i>Click an answer to see the response.</i></p>
+  <p>Make a quick guess. The lecturer covers this later in the video, so you can check your answer there. <i>Click an answer to see the response.</i></p>
 
   <div class="choices" role="group" aria-labelledby="q">
     <button type="button" aria-pressed="false">1950s</button>
