@@ -14,15 +14,15 @@
   button:focus-visible { outline: 3px solid #000000; outline-offset: 2px; }
   button[aria-pressed="true"] { background: #8f993e; border-color: #8f993e; color: #000000; }
   #feedback { margin: 12px 0 0; padding: 12px 14px; border-radius: 10px; border-left: 6px solid; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-  #feedback:empty { display: none; }
   #feedback.ok { border-color: #8f993e; }
   #feedback.no { border-color: #666666; }
+  #feedback.idle { border-color: #cfd3a8; background: #f6f7e4; color: #3f4514; font-style: italic; box-shadow: none; }
   @media (max-width: 600px) { body { padding: 0 20px 8px 20px; } }
 </style>
 </head>
 <body>
   <h2 id="q">When did lung cancer deaths among UK men peak?</h2>
-  <p>Make a quick guess. The lecturer covers this later in the video, so you can check your answer there. <i>Click an answer to see the response.</i></p>
+  <p>Make a quick guess. The lecturer covers this later in the video, so you can check your answer there.</p>
 
   <div class="choices" role="group" aria-labelledby="q">
     <button type="button" aria-pressed="false">1950s</button>
@@ -30,7 +30,7 @@
     <button type="button" aria-pressed="false">1990s</button>
   </div>
 
-  <div id="feedback" role="status" aria-live="polite"></div>
+  <div id="feedback" class="idle" role="status" aria-live="polite">Click an answer to see the response.</div>
 
 <script>
   var wrong = "Not quite. The peak was in the late 1970s. The lecturer shows this in the video, so look out for it.";
