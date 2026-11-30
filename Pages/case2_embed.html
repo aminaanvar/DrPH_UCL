@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study 2: sort the evidence</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"DM Sans",Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#000;background:#fff}
+  .container{width:100%;max-width:1200px;margin:0 auto;padding:12px}
+  .row{display:flex;flex-wrap:wrap;width:100%}
+  .col-12{width:100%;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
+  .col-6{flex:1 1 calc(50% - 8px);min-width:0}
+  .col-6 img{width:100%;height:auto;display:block;border:1px solid #cfd3a8;border-radius:10px}
+  .col-6 iframe{width:100%;max-width:100%;border:0;display:block}
+  .caption{font-size:14px;color:#444;margin:8px 0 0}
+  .caption a{color:#002855}
+
+  /* paper link block */
+  .paper{margin-top:20px;padding-top:20px;border-top:1px solid #e3e5c4}
+  .paper .col-12{align-items:center;justify-content:space-between;gap:16px 24px}
+  .paper .txt{flex:1 1 320px;min-width:0;line-height:1.7}
+  .paper h2{font-size:18px;margin:0 0 8px}
+  .paper p{margin:0}
+  .btn{display:inline-block;background:#818C4B;color:#000;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;padding:14px 28px;border-radius:999px}
+  .btn:hover{background:#6f7a3f}
+  .btn:focus-visible{outline:3px solid #002855;outline-offset:3px}
+  .sr{position:absolute;left:-9999px}
+
+  @media (max-width:900px){.col-6{flex:1 1 100%}}
+  @media (max-width:600px){.btn-col{width:100%}.btn{display:block;text-align:center}}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- Sorting activity: chart left, H5P right -->
+  <div class="row">
+    <div class="col-12">
+
+      <div class="col-6">
+        <iframe src="https://archive.ourworldindata.org/20261102-112946/grapher/lung-cancer-death-rates-males.html?time=earliest..2013&country=GBR~USA~ITA~URY&tab=line" title="Line chart of male lung cancer death rates per 100,000, 1950 to 2013, for the United Kingdom, Italy, Uruguay and the United States. The United Kingdom rises highest and falls from the late 1970s; Italy peaks later, in the 1990s." loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+        <p class="caption">Source: WHO Mortality Database, with minor processing by <a href="https://ourworldindata.org/grapher/lung-cancer-death-rates-males?time=earliest..2013&country=GBR~USA~ITA~URY" target="_blank" rel="noopener">Our World in Data</a>. Chart: Our World in Data.</p>
+      </div>
+
+      <div class="col-6">
+        <iframe class="h5p-iframe" src="https://app.lumi.education/api/v1/run/N5IEyy/embed" title="Sorting activity: sort the statements" width="1088" height="720" frameborder="0" allowfullscreen="allowfullscreen" allow="geolocation *; microphone *; camera *; midi *; encrypted-media *"></iframe>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- The 1952 paper: text left, button right -->
+  <div class="row paper">
+    <div class="col-12">
+
+      <div class="txt">
+        <h2>The 1952 paper</h2>
+        <p><strong>Richard Doll and Bradford Hill</strong> ran a case-control study to test whether smoking was connected to it. Use the paper and the lecture to learn more.</p>
+      </div>
+
+      <div class="btn-col">
+        <a class="btn" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2022425" target="_blank" rel="noopener noreferrer">Read the full paper<span class="sr"> (Doll and Hill, 1952, opens in a new tab)</span></a>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+<script src="https://app.Lumi.education/api/v1/h5p/core/js/h5p-resizer.js?v=2" charset="UTF-8"></script>
+</body>
+</html>
